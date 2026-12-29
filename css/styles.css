@@ -1,54 +1,4 @@
-
-/*
-==============================================
-Tabla de contenido
-==============================================
-
-1. Secciones
-2. Encabezados
-3. Precargador
-4. Barra de navegacion
-5. Clases de ayuda
-	a) Contenido del texto
-	b) Propiedades de imagen
-	c) Butones
-	d) Listas
-	e) Control de color
-	f) Cuadro de video
-	g) Paginacion
-	h) Formas
-6. Articulos
-7. Conteos
-8. Proyectos
-9. Servicios
-	a) Estilo clasico
-	b) Estilo moderno
-10. Testimonios
-11. 404(Pagina)
-12. Precios
-13. Equipo
-14. Cuadricula de blogs
-15. Lista de blogs
-16. Entrada en el blog
-17. Contacto
-18. Barras de progreso
-19. Acordeones
-20. Desplazarse al boton superior
-21. Pie de pagina
-22. Control deslizante de revolucion
-23. Tablas
-24. Deslizador automatico
-
-
-==============================================
-[Fin] Tabla de contenido
-==============================================
-*/
-
-
-/*-----------------------------------------
-1. Secciones
--------------------------------------------*/
+/* Secciones */
 .section-block{
 	padding: 25px 0px 50px 0px;
 	background-color: rgba(0, 89, 255, 0.219);
@@ -96,9 +46,7 @@ Tabla de contenido
 	
 }	
 
-/*-----------------------------------------
-2. Encabezados
--------------------------------------------*/
+/* Títulos */
 .section-heading{
 	margin-bottom: 10px;
 }
@@ -309,11 +257,7 @@ Tabla de contenido
     margin-bottom: 15px;
 }
 
-
-
-/*-----------------------------------------
-3. Precargador
--------------------------------------------*/
+/* Animación de carga */
 #preloader {
     position: fixed;
     left: 0;
@@ -374,9 +318,7 @@ Tabla de contenido
 }
 
 
-/*-----------------------------------------
-4. Barra de navegacion
--------------------------------------------*/
+/* Menú */
 .affix {
 	top: 0;
 	width: 100%;
@@ -501,7 +443,7 @@ Tabla de contenido
 	color: #000000 !important;
 }
 
-/*ESTILOS DE ICONOS DESPLEGABLES*/
+/* Flecha del menú */
 .navbar-links-custom .dropdown .dropdown-toggle:after{
 	content: "\f107";
 	font-family: FontAwesome;
@@ -526,7 +468,7 @@ Tabla de contenido
     background-color: transparent;
 }
 
-/*Punto de interrupcion de la barra de navegacion*/
+/* Menú en pantallas pequeñas */
 @media (max-width: 991px) {
 	.navbar-custom{
 		background: #fff;
@@ -609,15 +551,7 @@ Tabla de contenido
     background-color: rgba(0, 0, 0, 0.2); 
 }
 
-
-
-/*-----------------------------------------
-5. Clases de ayuda
--------------------------------------------*/
-
-/*--------------------
-a) Contenido del texto
-----------------------*/
+/* Textos */
 .text-content p{
 	font-size: 15px;
 	font-weight: 400;
@@ -626,9 +560,7 @@ a) Contenido del texto
 	margin-bottom: 15px;
 }
 
-/*--------------------
-b) Propiedades de imagen
-----------------------*/
+/* Imágenes */
 
 .rounded-border{
 	border-radius: 5px;
@@ -645,9 +577,7 @@ b) Propiedades de imagen
 }
 
 
-/*--------------------
-c) Botones
-----------------------*/
+/* Botones */
 .button-tag{
 	display: inline-block;
 	font-size: 12px;
@@ -718,9 +648,7 @@ c) Botones
 }
 
 
-/*--------------------
-d) Listas
-----------------------*/
+/* Listas */
 .primary-list{
 	padding-left: 0px;
 }
@@ -735,7 +663,7 @@ d) Listas
 	content: "\f00c";
 	font-family: FontAwesome;
 	font-size: 15px;
-	/*font-weight: 900;*/
+
 	color: #fff;
 	margin: 0px 5px 0px 5px;		
     color: #444fa9;
@@ -758,9 +686,7 @@ d) Listas
     padding-right: 15px;
 }
 
-/*--------------------
-e) Control de colores
-----------------------*/
+/* Colores */
 .primary-color h1, 
 .primary-color h2, 
 .primary-color h3, 
@@ -797,9 +723,7 @@ e) Control de colores
 	color: #fff !important;
 }
 
-/*--------------------
-f) Cuadro de video
-----------------------*/
+/* Video */
 .video-block-parallax{
     background-size: cover;
     background-attachment: fixed;
@@ -865,9 +789,7 @@ f) Cuadro de video
 }
 
 
-/*--------------------
-g) Paginacion
-----------------------*/
+/* Páginas */
 .paginator{
 	display: inline-block;
 	border: 2px solid #f1f1f1;
@@ -895,9 +817,7 @@ g) Paginacion
 }
 
 
-/*--------------------
-h) Formas
-----------------------*/
+/* Formularios */
 .primary-form input, .primary-form textarea {
     color: #424040;
     font-size: 14px;
@@ -945,11 +865,7 @@ h) Formas
     font-size: 13px;
 }
 
-
-
-/*-----------------------------------------
-6. Articulos
--------------------------------------------*/
+/* Cuadros */
 .article-box{
 	margin: 10px 0px 10px 0px;
 }
@@ -992,9 +908,7 @@ h) Formas
 }
 
 
-/*-----------------------------------------
-7. Conteos
--------------------------------------------*/
+/* Contadores */
 @media screen and (max-width:991px) {
 	.countup-box{
 		margin: 15px 0px 15px 0px;
@@ -1025,7 +939,7 @@ h) Formas
 .countup-box-left{
 	width: 25%;
 	float: left;
-	/*padding-top: 10px;*/
+
 }
 .countup-box-right{
 	width: 75%;
@@ -1034,9 +948,7 @@ h) Formas
 }
 
 
-/*-----------------------------------------
-8. Proyectos
--------------------------------------------*/
+/* Proyectos */
 
 .latest-projects{
 	margin-top: 60px;
@@ -1125,15 +1037,9 @@ h) Formas
 	background: #2c95eb;
 }
 
+/* Servicios */
 
-
-/*-----------------------------------------
-9. Servicios
--------------------------------------------*/
-
-/*--------------------
-a) Estilo clasico
-----------------------*/
+/* Cuadro normal */
 .service-box{
 	background: #fff;
 	border: 1px solid #e6e6e6;
@@ -1184,9 +1090,7 @@ a) Estilo clasico
 	box-shadow: 0 0 50px 10px rgba(0,0,0,.06);
 }
 
-/*--------------------
-b) Estilo moderno
-----------------------*/
+/* Cuadro con fondo oscuro */
 .modern-box{
 	background: rgba(0, 0, 0, 0.2);
 	border-radius: 2px;
@@ -1222,9 +1126,7 @@ b) Estilo moderno
 }
 
 
-/*-----------------------------------------
-10. Testimonios
--------------------------------------------*/
+/* Opiniones */
 .testmonial-block {
 	margin: 0px 150px 0px 150px;	
 }
@@ -1257,9 +1159,7 @@ b) Estilo moderno
 }
 
 
-/*-----------------------------------------
-11. 404(Pagina) 
--------------------------------------------*/
+/* Página de error */
 .error-bg{
 	width: 100%;
 	height: 100%;
@@ -1312,9 +1212,7 @@ b) Estilo moderno
 }
 
 
-/*-----------------------------------------
-12. Precios
--------------------------------------------*/
+/* Precios */
 .pricing-block{
 	position: relative;
 	overflow: hidden;	
@@ -1383,11 +1281,7 @@ b) Estilo moderno
 	background: #2c95eb;
 }
 
-
-
-/*-----------------------------------------
-13. Equipo
--------------------------------------------*/
+/* Especialistas */
 .team-box{
 	position: relative;
 	display: block;
@@ -1467,9 +1361,7 @@ b) Estilo moderno
 }
 
 
-/*-----------------------------------------
-14. Cuadricula de blogs
--------------------------------------------*/
+/* Artículos en cuadros */
 
 .blog-grid{
 	border: 1px solid rgba(238, 238, 238, 0.658);
@@ -1572,9 +1464,7 @@ b) Estilo moderno
 }
 
 
-/*-----------------------------------------
-15. Lista de blogs
--------------------------------------------*/
+/* Artículos en lista */
 
 .blog-list{
 	margin: 30px 0px 20px 0px;
@@ -1631,8 +1521,6 @@ b) Estilo moderno
 .blog-list a:hover i{
 	color: #3b3b3b;
 }
-
-	/*derecha*/
 
 .blog-search input{
 	border-radius: 3px;
@@ -1771,11 +1659,7 @@ b) Estilo moderno
 	margin-left: 5px; 
 }
 
-
-
-/*-----------------------------------------
-16. Entrada en el blog
--------------------------------------------*/
+/* Un artículo */
 .blog-post-img{
 	width: 100%;
 	height: auto;
@@ -1826,9 +1710,7 @@ b) Estilo moderno
 }
 
 
-/*-----------------------------------------
-17. Contacto
--------------------------------------------*/
+/* Contacto */
 .contact-box{
 	border-bottom: 2px solid #2c95eb;
 	border: 1px solid #ecebeb; 
@@ -1913,9 +1795,7 @@ b) Estilo moderno
 }
 
 
-/*-----------------------------------------
-18. Barras de progreso
--------------------------------------------*/
+/* Barras con porcentajes */
 .progress-text{
 	font-size: 13px;
 	font-weight: 500;
@@ -1943,9 +1823,7 @@ b) Estilo moderno
 }
 
 
-/*-----------------------------------------
-19. Acordeones
--------------------------------------------*/
+/* Preguntas que se abren */
 .accordion{
 	background: #fff !important;
 	box-shadow: none;
@@ -2004,9 +1882,7 @@ b) Estilo moderno
 }
 
 
-/*-----------------------------------------
-20. Desplazarse al boton superior
--------------------------------------------*/
+/* Botón para volver arriba */
 .scroll-to-top{
 	font-size: 13px;  
 	font-weight: 600;
@@ -2046,9 +1922,7 @@ b) Estilo moderno
 }
 
 
-/*-----------------------------------------
-21. Pie de pagina
--------------------------------------------*/
+/* Pie de página */
 #footer{
 	background: #1b1b1d;
 	padding: 60px 0px 60px 0px;
@@ -2172,13 +2046,7 @@ b) Estilo moderno
 	color: #2c95eb !important;
 }
 
-
-
-
-
-/*-----------------------------------------
-22 Control deslizante de revolucion
--------------------------------------------*/
+/* Slider de la portada */
 .rev-slider-content{
 	z-index: 19 !important;
 	white-space: nowrap; 
@@ -2235,9 +2103,7 @@ b) Estilo moderno
     cursor: pointer;
 }
 
-/*-----------------------------------------
-23. Tablas
--------------------------------------------*/
+/* Tablas */
 table {
 	font-family: arial, sans-serif;
 	border-collapse: transparent;
@@ -2254,9 +2120,6 @@ table {
   tr:nth-child(even) {
 	background-color: transparent;
   }
-
-
-  
 
   .containerrrr {
 	display: flex;
@@ -2281,13 +2144,8 @@ table {
   img {
 	float: left;
   }
-  
 
-
-
-/*-----------------------------------------
-IMG
--------------------------------------------*/
+/* Cuadros con imagen */
 
 
 .cuadro {
@@ -2297,12 +2155,12 @@ IMG
 	margin: 10px;
 	padding: 10px;
   }
-  /* Estilos para los títulos de los cuadros */
+  /* Título del cuadro */
   .cuadro h2 {
 	font-size: 20px;
 	font-weight: bold;
   }
-  /* Estilos para las descripciones de los cuadros */
+  /* Texto del cuadro */
   .cuadro p {
 	font-size: 16px;
   }
@@ -2314,31 +2172,26 @@ IMG
 
 
 .cuadro {
-    background-color: #ccf7f8; /* add a background color to the boxes */
-    border: 2px solid #81dcf3; /* add a border to the boxes */
-    border-radius: 10px; /* add rounded corners to the boxes */
-    padding: 20px; /* add some padding to the inside of the boxes */
-    margin: 20px; /* add some margin to the outside of the boxes */
+    background-color: #ccf7f8;
+    border: 2px solid #81dcf3;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px;
 }
 .cuadro h2 {
-    color: #F38181; /* change the color of the headings */
-    font-size: 1.5em; /* increase the font size of the headings */
-    font-family: 'Open Sans', sans-serif; /* change the font family of the headings */
+    color: #F38181;
+    font-size: 1.5em;
+    font-family: 'Open Sans', sans-serif;
 }
 
 .cuadro p {
-    color: #333333; /* change the color of the paragraphs */
-    font-size: 1.2em; /* increase the font size of the paragraphs */
-    font-family: 'Open Sans', sans-serif; /* change the font family of the paragraphs */
+    color: #333333;
+    font-size: 1.2em;
+    font-family: 'Open Sans', sans-serif;
 }
 .text-center {
     text-align: center;
 }
-
-
-
-
-
 
   .card-section {
 	display: flex;
@@ -2371,8 +2224,6 @@ IMG
 	  width: 90%;
 	}
   }
-  
-  
 
   .card p {
 	font-size: 16px;
@@ -2381,9 +2232,7 @@ IMG
   }
   
 
-/*-----------------------------------------
-24. Deslizador automatico
--------------------------------------------*/
+/* Slider automático */
   *{
     margin: 0;
     padding: 0;

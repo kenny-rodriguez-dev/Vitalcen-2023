@@ -1,38 +1,11 @@
-/*
-==============================================
-Tabla de contenido
-==============================================
-
-1. Carruseles de buhos
-2. Contar hasta
-3. Grafico circular
-3. barra de navegacion
-4. Modalidad de video
-5. Precargador
-6. Vuelve al comienzo
-7. Isotopo
-8. WOW
-9. Control deslizante de revolucion
-
-==============================================
-[Fin] Tabla de contenido
-==============================================
-*/
-
 "use strict";
 
 
 $(document).ready(function() {
 
-/*------------------------------------
-    1. Carruseles de buhos
---------------------------------------*/  
+// Carruseles
 
-
-
-/*---------------------
-Testimonios
------------------------*/
+// Opiniones
 
   $('#testmonials').owlCarousel({
     loop: false,
@@ -55,11 +28,7 @@ Testimonios
     }
   })
 
-
-
-/*---------------------
-Carrusel de socios
------------------------*/
+// Convenios
 
   $('#partners').owlCarousel({
     loop: true,
@@ -86,9 +55,7 @@ Carrusel de socios
   })
 
 
-/*------------------------------------
-    2. Contar hasta
---------------------------------------*/  
+// Números que van subiendo
 
     $('.countup').counterUp({
         delay: 5,
@@ -96,9 +63,7 @@ Carrusel de socios
     });
 
 
-/*------------------------------------
-    3. Barra de navegacion
---------------------------------------*/    
+// Menú
 
   if ($(window).width() > 991) {
     $('ul.nav li.dropdown').hover(function() {
@@ -135,12 +100,7 @@ Carrusel de socios
     }
   })
 
-
-
-
-/*------------------------------------
-    4. Modalidad de video
---------------------------------------*/ 
+// Al cerrar la ventana se detiene el video
 
   $('#videomodal').on('hidden.bs.modal', function() {
     var $this = $(this).find('iframe'),
@@ -158,18 +118,14 @@ Carrusel de socios
   });
 
 
-/*------------------------------------
-    5. Precargador
---------------------------------------*/ 
+// Quita la animación de carga
 
   $('#preloader').fadeOut('normall', function() {
       $(this).remove();
   });
 
 
-/*------------------------------------
-    6. Vuelve al comienzo
---------------------------------------*/ 
+// Botón para volver arriba
 
     $(window).scroll(function(){
         if($(this).scrollTop() > 500) {
@@ -185,14 +141,8 @@ Carrusel de socios
         $("html, body").animate({scrollTop: 0},600);
     });
 
+// Filtros
 
-
-/*------------------------------------
-    7. Isotopo
---------------------------------------*/  
-
-// external js: isotope.pkgd.js
-// init Isotope
 var $grid = $('.isotope-grid').isotope({
   itemSelector: '.isotope-item',
   layoutMode: 'fitRows',
@@ -208,25 +158,25 @@ var $grid = $('.isotope-grid').isotope({
   }
 });
 
-// funciones de filtro
+
 var filterFns = {
-  // mostrar si el nombre termina con -ium
+  // Los que terminan en "ium"
   ium: function() {
     var name = $(this).find('.name').text();
     return name.match( /ium$/ );
   }
 };
 
-// hacer clic en el boton de filtro de enlace
+// Al presionar un botón filtra los cuadros
 $('#filters').on( 'click', 'button', function() {
   var filterValue = $( this ).attr('data-filter');
-  // use filterFn si coincide con el valor
+
   filterValue = filterFns[ filterValue ] || filterValue;
   $grid.isotope({ filter: filterValue });
 });
 
 
-// cambiar la clase marcada en los botones
+// Marca el botón elegido
 $('.latest-projects').each( function( i, buttonGroup ) {
   var $buttonGroup = $( buttonGroup );
   $buttonGroup.on( 'click', 'button', function() {
@@ -235,20 +185,14 @@ $('.latest-projects').each( function( i, buttonGroup ) {
   });
 });
 
-
-
-/*------------------------------------
-    8. WOW
---------------------------------------*/ 
+// Animaciones al bajar
 new WOW().init();
 
 
 });
 
 
-/*------------------------------------
-    9. Control deslizante de revolucion
---------------------------------------*/
+// Slider de la portada
 if($("#rev_slider_24_1").length !== 0) {
   var tpj=jQuery;
   var revapi24;
@@ -312,5 +256,5 @@ if($("#rev_slider_24_1").length !== 0) {
     }
 
             if(revapi24) revapi24.revSliderSlicey();
-  }); /*lista*/
+  });
 }

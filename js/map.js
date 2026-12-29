@@ -1,6 +1,6 @@
 function initMap() {
-  // Cree un nuevo objeto StyledMapType, pasandole una matriz de estilos,
-  // y el nombre que se mostrara en el control de tipo de mapa.
+  // Colores del mapa
+
   var styledMapType = new google.maps.StyledMapType(
   [
     {
@@ -94,8 +94,8 @@ function initMap() {
   
   {name: 'Styled Map'});
 
-  // Cree un objeto de mapa e incluya MapTypeId para agregar
-  // al control de tipo de mapa.
+  // Crea el mapa
+
   var myLatlng = new google.maps.LatLng(51.5165957,-0.1277179);
   var mapOptions = {
     zoom: 12,
@@ -108,10 +108,10 @@ function initMap() {
       title:"Hello World!"
   });
 
-  // O agregue el marcador al mapa, llame a setMap();
+  // Pone el marcador
   marker.setMap(map);
 
-  //Asocie el mapa con estilo con MapTypeId y configurelo para mostrar.
+  // Usa los colores de arriba
   map.mapTypes.set('styled_map', styledMapType);
   map.setMapTypeId('styled_map');
 }
