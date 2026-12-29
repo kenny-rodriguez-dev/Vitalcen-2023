@@ -1,74 +1,35 @@
-# Sitio Web de Vitalcen
+# Vitalcen
 
+Sitio web del Centro Médico Vitalcen, en Milagro, Ecuador. Lo hice en mis prácticas preprofesionales, entre noviembre de 2022 y enero de 2023.
 
+**Ver en línea:** https://vitalcen.com
 
-### Descripción del Proyecto
+---
 
-El sitio web de **Vitalcen** es un sitio web estático diseñado para presentar la información de un centro médico. La plataforma permite a los visitantes acceder a información esencial sobre los servicios, el equipo profesional, y la historia de la clínica, sirviendo como una herramienta de comunicación integral para la institución.
+## Qué tiene
 
+- Una página para cada especialidad médica.
+- Laboratorio, imágenes, medicina ocupacional y salud empresarial.
+- Información del centro, promociones y convenios.
+- Contacto con dirección, teléfonos, horarios y un formulario.
+- Diseño que se adapta al celular.
 
+## Tecnologías
 
-### Características Principales
+HTML, CSS, JavaScript, Bootstrap y jQuery.
 
-* **Información de la Institución:** El sistema presenta detalles sobre la fundación y evolución de la clínica Vitalcen.
+---
 
-* **Catálogo de Servicios:** Permite a los visitantes explorar los servicios médicos especializados que se ofrecen.
+## Cómo abrirlo en tu computadora
 
-* **Directorio de Profesionales:** Muestra información sobre el equipo médico calificado, sus especialidades y áreas de experiencia.
+```bash
+git clone https://github.com/kenny-rodriguez-dev/Vitalcen-2023.git
+```
 
-* **Información de Contacto:** Proporciona a los usuarios los datos de contacto, incluyendo dirección, números de teléfono y horarios de atención.
-
-* **Validación de Datos:** Implementación de lógica básica para la validación de formularios de contacto.
-
-
-
-## Tecnologías Utilizadas
-
-Este proyecto fue construido con las siguientes tecnologías:
-
-
-
-* **Front-End:** HTML, CSS, JavaScript
-
-
-
-## Configuración y Ejecución Local
-
-Siga estos pasos para configurar y ejecutar el proyecto en su máquina local:
-
-
-
-1.  **Clonar el repositorio:**
-
-   ```bash
-
-   git clone \[https://github.com/su-usuario/vitalcen-2023.git](https://github.com/su-usuario/vitalcen-2023.git)
-
-   ```
-
-2.  **Navegar al directorio del proyecto:**
-
-   ```bash
-
-   cd vitalcen-2023
-
-   ```
-
-3.  **Abrir el archivo principal:**
-
-   Simplemente debe abrir el archivo `index.html` en su navegador web.
-
-
-
-## Estado del Proyecto
-
-Este es un **sitio web estático**. Está diseñado para una entidad y para demostrar mis habilidades técnicas en el desarrollo web.
+Después abre el archivo `index.html` en el navegador. No hace falta instalar nada.
 
 ---
 
 ## Autor
 
-* **Kenny Rodríguez**
-* [Perfil de LinkedIn](https://www.linkedin.com/in/kennyrodriguezm/)
-
----
+**Kenny Rodríguez** · [LinkedIn](https://www.linkedin.com/in/kennyrodriguezm/) · [GitHub](https://github.com/kenny-rodriguez-dev)
